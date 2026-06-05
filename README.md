@@ -1,0 +1,2 @@
+# Cardiovascular-Risk-Assessment-and-Early-Detection-Analytics
+Project Title  Cardiovascular Risk Assessment and Early Detection Analytics  Objectives Analyze cardiovascular risk factors. Identify patterns associated with heart disease. Build predictive models for early risk detection. Create interactive dashboards for health insights. Tools Python Pandas NumPy Matplotlib Scikit-Learn Power BI/Tableau
